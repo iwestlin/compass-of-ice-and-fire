@@ -408,6 +408,10 @@ export class MapPageComponent {
         private routeService: RouteService,
     ) {
         effect(() => {
+            document.documentElement.lang = this.language();
+        });
+
+        effect(() => {
             const highlight = this.searchHighlightFeature();
             if (highlight && this.hasCard(highlight)) {
                 this.mapService.openFeatureCard(highlight);
