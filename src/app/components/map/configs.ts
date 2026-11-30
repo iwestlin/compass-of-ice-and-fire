@@ -31,7 +31,7 @@ import { omit } from 'lodash';
 
 export const MAP_STYLE: StyleSpecification = {
     version: 8,
-    glyphs: 'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf',
+    glyphs: 'glyphs/{fontstack}/{range}.pbf',
     sources: {},
     layers: [
         {

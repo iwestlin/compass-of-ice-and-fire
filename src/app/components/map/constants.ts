@@ -99,9 +99,9 @@ export const CLICKABLE_LAYER_IDS = [
 ];
 
 export enum FontStyle {
-    Regular = 'Noto Sans Regular',
-    Italic = 'Noto Sans Italic',
-    Bold = 'Noto Sans Bold',
+    Regular = 'NotoSans-Regular',
+    Italic = 'NotoSans-Italic',
+    Bold = 'NotoSans-Bold',
 }
 
 export enum FontSize {
