@@ -11,8 +11,20 @@ export interface UrlParts {
 })
 export class UrlService {
     get path(): string {
-        const [path] = this.urlParts;
+        const [rawPath] = this.urlParts;
+        let path = rawPath || '';
+        const basePath = this.basePath;
+
+        if (basePath && (path === basePath || path.startsWith(`${basePath}/`))) {
+            path = path.slice(basePath.length);
+        }
+
         return path ? decodeURIComponent(path.replace(/^\//, '')) : '';
+    }
+
+    private get basePath(): string {
+        const base = new URL(document.baseURI).pathname;
+        return base.endsWith('/') ? base.slice(0, -1) : base;
     }
 
     set path(path: string) {
