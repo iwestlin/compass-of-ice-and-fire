@@ -13,3 +13,6 @@ The map is created with [MapLibre GL JS](https://maplibre.org/).
 The map data has been independently created for Compass of Ice and Fire.
 
 Geographic features have been manually drawn using *The Lands of Ice and Fire* by George R. R. Martin and Jonathan Roberts as the primary cartographic reference, together with other published reference materials from the world of *A Song of Ice and Fire*.
+### Credits
+
+Original project: [Compass of Ice and Fire](https://github.com/vlad-lap/compass-of-ice-and-fire) by Vlad Lapshov. This localized edition builds on it.
