@@ -36,6 +36,8 @@ export const GEODATA_URLS: GeodataDict<string> = {
     theFiveForts: 'geodata/got_five_forts.geojson',
 };
 
+export const GEODATA_VERSION = '20261130-5';
+
 export const ROAD_NETWORK_URL = 'geodata/road-network.json';
 export const BARRIER_CROSSINGS_URL = 'geodata/barrier-crossings.json';
 

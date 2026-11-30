@@ -4,7 +4,7 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { GetBarrierCrossings, GetGeodata, GetRoadNetwork } from './geodata.actions';
 import { Observable, tap } from 'rxjs';
-import { GEODATA_URLS, BARRIER_CROSSINGS_URL, ROAD_NETWORK_URL } from '../../constants';
+import { GEODATA_URLS, BARRIER_CROSSINGS_URL, ROAD_NETWORK_URL, GEODATA_VERSION } from '../../constants';
 import { FeatureData, GeodataDict, GeodataType, BarrierCrossing, BarrierCrossings, RoadNetwork } from '../../models';
 import { getCentralPoint, getLocationsSearchOptions, getMiddleMultiPoint, getSearchOptions } from '../../utils';
 import { flatten, mapValues, omit } from 'lodash';
@@ -135,7 +135,7 @@ export class GeodataState {
         { key }: GetGeodata,
     ): Observable<FeatureCollection> {
         return this.http
-            .get<FeatureCollection>(GEODATA_URLS[key])
+            .get<FeatureCollection>(`${GEODATA_URLS[key]}?v=${GEODATA_VERSION}`)
             .pipe(tap(geodata => patchState({ [key]: geodata })));
     }
 
@@ -144,7 +144,7 @@ export class GeodataState {
         { patchState }: StateContext<GeodataStateModel>,
     ): Observable<RoadNetwork> {
         return this.http
-            .get<RoadNetwork>(ROAD_NETWORK_URL)
+            .get<RoadNetwork>(`${ROAD_NETWORK_URL}?v=${GEODATA_VERSION}`)
             .pipe(tap(roadNetwork => patchState({ roadNetwork })));
     }
 
@@ -153,7 +153,7 @@ export class GeodataState {
         { patchState }: StateContext<GeodataStateModel>,
     ): Observable<BarrierCrossings> {
         return this.http
-            .get<BarrierCrossings>(BARRIER_CROSSINGS_URL)
+            .get<BarrierCrossings>(`${BARRIER_CROSSINGS_URL}?v=${GEODATA_VERSION}`)
             .pipe(tap(({ crossings }) => patchState({ barrierCrossings: crossings })));
     }
 }
