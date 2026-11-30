@@ -1,110 +1,137 @@
 {
     "recent": {
         "en": "Recent",
-        "ru": "Недавние"
+        "ru": "Недавние",
+        "zh": "最近"
     },
     "castle": {
         "en": "Castles",
-        "ru": "Замки"
+        "ru": "Замки",
+        "zh": "城堡"
     },
     "city": {
         "en": "Cities",
-        "ru": "Города"
+        "ru": "Города",
+        "zh": "城市"
     },
     "settlement": {
         "en": "Settlements",
-        "ru": "Поселения"
+        "ru": "Поселения",
+        "zh": "聚落"
     },
     "ruin": {
         "en": "Ruins",
-        "ru": "Руины"
+        "ru": "Руины",
+        "zh": "废墟"
     },
     "other": {
         "en": "Other",
-        "ru": "Прочее"
+        "ru": "Прочее",
+        "zh": "其他"
     },
     "roads": {
         "en": "Roads",
-        "ru": "Дороги"
+        "ru": "Дороги",
+        "zh": "道路"
     },
     "kingdoms": {
         "en": "Kingdoms",
-        "ru": "Королевства"
+        "ru": "Королевства",
+        "zh": "王国"
     },
     "countries": {
         "en": "Countries",
-        "ru": "Страны"
+        "ru": "Страны",
+        "zh": "国家"
     },
     "regions": {
         "en": "Regions",
-        "ru": "Регионы"
+        "ru": "Регионы",
+        "zh": "地区"
     },
     "theWall": {
         "en": "The Wall",
-        "ru": "Стена"
+        "ru": "Стена",
+        "zh": "绝境长城"
     },
     "theFiveForts": {
         "en": "The Five Forts",
-        "ru": "Пять Твердынь"
+        "ru": "Пять Твердынь",
+        "zh": "五垒"
     },
     "continents": {
         "en": "Continents",
-        "ru": "Континенты"
+        "ru": "Континенты",
+        "zh": "大陆"
     },
     "islands": {
         "en": "Islands",
-        "ru": "Острова"
+        "ru": "Острова",
+        "zh": "岛屿"
     },
     "seas": {
         "en": "Seas",
-        "ru": "Моря"
+        "ru": "Моря",
+        "zh": "海"
     },
     "bays": {
         "en": "Bays",
-        "ru": "Заливы"
+        "ru": "Заливы",
+        "zh": "海湾"
     },
     "straits": {
         "en": "Straits",
-        "ru": "Проливы"
+        "ru": "Проливы",
+        "zh": "海峡"
     },
     "rivers": {
         "en": "Rivers",
-        "ru": "Реки"
+        "ru": "Реки",
+        "zh": "河流"
     },
     "lakes": {
         "en": "Lakes",
-        "ru": "Озёра"
+        "ru": "Озёра",
+        "zh": "湖泊"
     },
     "mountains": {
         "en": "Mountains",
-        "ru": "Горы"
+        "ru": "Горы",
+        "zh": "山脉"
     },
     "forests": {
         "en": "Forests",
-        "ru": "Леса"
+        "ru": "Леса",
+        "zh": "森林"
     },
     "shores": {
         "en": "Shores",
-        "ru": "Побережья"
+        "ru": "Побережья",
+        "zh": "海岸"
     },
     "vales": {
         "en": "Vales",
-        "ru": "Долины"
+        "ru": "Долины",
+        "zh": "谷地"
     },
     "steppes": {
         "en": "Steppes",
-        "ru": "Степи"
+        "ru": "Степи",
+        "zh": "草原"
     },
     "swamps": {
         "en": "Swamps",
-        "ru": "Болота"
+        "ru": "Болота",
+        "zh": "沼泽"
     },
     "deserts": {
         "en": "Deserts",
-        "ru": "Пустыни"
+        "ru": "Пустыни",
+        "zh": "沙漠"
     },
     "wastelands": {
         "en": "Wastelands",
-        "ru": "Пустоши"
+        "ru": "Пустоши",
+        "zh": "荒原"
     }
 }

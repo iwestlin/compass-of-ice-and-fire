@@ -24,6 +24,13 @@ export interface FeatureData {
     nameVariant_ru?: string;
     category_ru?: string;
     ClaimedBy_ru?: string;
+
+    name_zh?: string;
+    type_zh?: string;
+    description_zh?: string;
+    nameVariant_zh?: string;
+    category_zh?: string;
+    ClaimedBy_zh?: string;
 }
 
 export type LocationType = 'city' | 'settlement' | 'castle' | 'ruin' | 'other';

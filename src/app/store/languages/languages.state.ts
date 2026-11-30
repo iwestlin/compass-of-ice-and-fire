@@ -83,6 +83,7 @@ export class LanguagesState {
         const aboutUrls: LanguageDict = {
             en: 'data/about.md',
             ru: 'languages/ru/about.md',
+            zh: 'languages/zh/about.md',
         };
 
         return this.http.get(aboutUrls[language], { responseType: 'text' }).pipe(

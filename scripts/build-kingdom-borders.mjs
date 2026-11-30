@@ -137,6 +137,7 @@ export function buildKingdomBorders(kingdoms, continents, islands) {
                     id: second ? `border-${first.id}-${second.id}` : `border-${first.id}`,
                     name: second ? `${first.name} - ${second.name}` : first.name,
                     name_ru: second ? `${first.name_ru} - ${second.name_ru}` : first.name_ru,
+                    name_zh: second ? `${first.name_zh} - ${second.name_zh}` : first.name_zh,
                 },
                 geometry,
             };

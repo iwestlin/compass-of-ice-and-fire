@@ -2,7 +2,7 @@ import { GeodataDict, Language, ModeIcon, TravelMode } from './models';
 
 export const APP_TITLE = 'Compass of Ice and Fire';
 
-export const AVAILABLE_LANGUAGES: Language[] = ['en', 'ru'];
+export const AVAILABLE_LANGUAGES: Language[] = ['en', 'ru', 'zh'];
 export const DEFAULT_LANGUAGE: Language = 'en';
 
 export const RECENT = 'recent' as const;

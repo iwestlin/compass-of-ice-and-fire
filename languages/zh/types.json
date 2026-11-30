@@ -1,0 +1,20 @@
+{
+    "city": "城市",
+    "settlement": "聚落",
+    "castle": "城堡",
+    "other": "其他",
+    "country": "国家",
+    "region": "地区",
+    "island": "岛屿",
+    "shore": "海岸",
+    "vale": "谷地",
+    "forest": "森林",
+    "swamp": "沼泽",
+    "snow": "雪原",
+    "desert": "沙漠",
+    "wasteland": "荒原",
+    "steppe": "草原",
+    "bay": "海湾",
+    "sea": "海",
+    "strait": "海峡"
+}
