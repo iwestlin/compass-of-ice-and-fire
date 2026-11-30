@@ -25,12 +25,12 @@ export class CoatOfArmsUrlPipe implements PipeTransform {
         }
 
         const overrides = {
-            'castle-new-barrel': '/coats-of-arms/House_Fossoway_of_New_Barrel.svg',
-            'castle-widows-watch': "/coats-of-arms/House_Flint_of_Widow's_Watch.svg",
-            'castle-flints-finger': "/coats-of-arms/House_Flint_of_Flint's_Finger.svg",
+            'castle-new-barrel': 'coats-of-arms/House_Fossoway_of_New_Barrel.svg',
+            'castle-widows-watch': "coats-of-arms/House_Flint_of_Widow's_Watch.svg",
+            'castle-flints-finger': "coats-of-arms/House_Flint_of_Flint's_Finger.svg",
         };
 
-        const url = overrides[id] ?? `/coats-of-arms/House_${ClaimedBy}.svg`;
+        const url = overrides[id] ?? `coats-of-arms/House_${ClaimedBy}.svg`;
         return this.store
             .dispatch(new GetCoatOfArms(id, url))
             .pipe(map(() => this.store.selectSnapshot(CoatsOfArmsState.byId(id))));

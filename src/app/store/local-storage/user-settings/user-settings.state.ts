@@ -33,9 +33,12 @@ export class UserSettingsState implements NgxsOnInit {
             return;
         }
 
+        const queryLanguage = new URLSearchParams(window.location.search).get('lang') as Language | null;
         const userLocale = navigator.language;
         const userLanguage =
-            AVAILABLE_LANGUAGES.find(lang => userLocale.startsWith(lang)) ?? DEFAULT_LANGUAGE;
+            (queryLanguage && AVAILABLE_LANGUAGES.includes(queryLanguage) ? queryLanguage : null)
+            ?? AVAILABLE_LANGUAGES.find(lang => userLocale.startsWith(lang))
+            ?? DEFAULT_LANGUAGE;
 
         if (userLanguage) {
             dispatch(new SetLanguage(userLanguage));
